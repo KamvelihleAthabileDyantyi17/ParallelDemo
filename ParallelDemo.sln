@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParallelDemo", "ParallelDemo.csproj", "{FC303E60-1002-4CAD-B972-9F66BEE1AC5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC303E60-1002-4CAD-B972-9F66BEE1AC5D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC303E60-1002-4CAD-B972-9F66BEE1AC5D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC303E60-1002-4CAD-B972-9F66BEE1AC5D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC303E60-1002-4CAD-B972-9F66BEE1AC5D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD0EF01B-7161-4E93-BC80-D085B7FCA8F3}
+	EndGlobalSection
+EndGlobal
